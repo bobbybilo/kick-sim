@@ -1,0 +1,11 @@
+# Bundled third-party model files are data, not authored source code.
+# Exclude them from GitHub Linguist's language statistics.
+movenet-tensorflow2-singlepose-lightning-v4/** linguist-vendored
+movenet-tflite-singlepose-lightning-v1.tar.gz linguist-vendored
+3.tflite linguist-vendored
+
+# Converted Core ML model package contains generated model artifacts.
+KickSim/KickSim/MoveNet.mlpackage/** linguist-generated
+
+# Xcode's per-user state is not authored application code.
+*.xcuserstate linguist-generated
