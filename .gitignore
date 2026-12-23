@@ -1,0 +1,9 @@
+# Xcode local settings and build output
+.DS_Store
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+# Python offline diagnostics
+__pycache__/
+*.pyc
